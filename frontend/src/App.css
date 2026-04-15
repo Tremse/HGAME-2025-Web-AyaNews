@@ -1,0 +1,255 @@
+:root {
+  --tengu-red: #d32f2f;
+  --tengu-black: #212121;
+  --paper-bg: #fdfbf7;
+  --border-color: #3e2723;
+}
+
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: "Georgia", "Times New Roman", "Songti SC", serif;
+  background-color: #5d4037;
+  color: var(--tengu-black);
+  height: 100%;
+}
+
+.app-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.center-layout {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.paper-container {
+  background-color: var(--paper-bg);
+  width: 90%;
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 40px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  border: 1px solid #d7ccc8;
+  position: relative;
+}
+
+.news-header {
+  background-color: var(--tengu-black);
+  color: var(--paper-bg);
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 5px solid var(--tengu-red);
+  box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+.news-brand {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.brand-icon {
+  font-size: 2.5rem;
+}
+
+.brand-text h1 {
+  margin: 0;
+  font-size: 1.8rem;
+  letter-spacing: 2px;
+}
+
+.brand-text small {
+  color: #bdbdbd;
+  font-family: sans-serif;
+}
+
+.news-card {
+  background: white;
+  padding: 40px;
+  width: 100%;
+  max-width: 400px;
+  border: 3px double var(--tengu-black);
+  text-align: center;
+}
+
+.card-header h2 {
+  border-bottom: 2px solid var(--tengu-red);
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+  color: var(--tengu-black);
+}
+
+.form-group {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.form-group label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+  font-family: sans-serif;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #aaa;
+  background: #fff;
+  font-size: 16px;
+  box-sizing: border-box; 
+  transition: border-color 0.3s;
+}
+
+input:focus, textarea:focus {
+  border-color: var(--tengu-red);
+  outline: none;
+}
+
+button {
+  cursor: pointer;
+  font-weight: bold;
+  text-transform: uppercase;
+  transition: all 0.2s;
+  border: none;
+}
+
+.btn-primary {
+  width: 100%;
+  padding: 12px;
+  background-color: var(--tengu-red);
+  color: white;
+  font-size: 16px;
+  letter-spacing: 1px;
+}
+
+.btn-primary:hover {
+  background-color: #b71c1c;
+  transform: translateY(-2px);
+}
+
+.btn-logout {
+  background: transparent;
+  border: 2px solid white;
+  color: white;
+  padding: 5px 15px;
+}
+
+.btn-logout:hover {
+  background: white;
+  color: var(--tengu-black);
+}
+
+.btn-submit {
+  background-color: var(--tengu-black);
+  color: white;
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+.btn-submit:hover {
+  background-color: var(--tengu-red);
+}
+
+.link-text {
+  color: var(--tengu-red);
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.link-text:hover {
+  text-decoration: underline;
+}
+
+.main-content {
+  display: flex;
+  gap: 40px;
+  flex: 1;
+}
+
+.column-left {
+  flex: 2;
+  border-right: 1px dashed #ccc;
+  padding-right: 40px;
+}
+
+.column-right {
+  flex: 1;
+}
+
+.section-title h3 {
+  border-left: 5px solid var(--tengu-red);
+  padding-left: 10px;
+  margin-top: 0;
+}
+
+.comment-item {
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.comment-meta {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-family: sans-serif;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.tag {
+  background: var(--tengu-red);
+  color: white;
+  padding: 2px 6px;
+  font-size: 0.7rem;
+  font-weight: bold;
+}
+
+.comment-body {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.publish-box {
+  background: #eee;
+  padding: 20px;
+  margin-bottom: 30px;
+}
+
+.publish-box h3 {
+  margin-top: 0;
+}
+
+.ad-box {
+  border: 2px dashed #ccc;
+  padding: 20px;
+  text-align: center;
+  color: #888;
+}
+
+@media (max-width: 768px) {
+  .main-content {
+    flex-direction: column-reverse;
+  }
+  
+  .column-left {
+    border-right: none;
+    padding-right: 0;
+  }
+
+  .paper-container {
+    width: 100%;
+    padding: 20px;
+    margin: 0;
+  }
+}

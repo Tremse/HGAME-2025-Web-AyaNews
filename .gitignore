@@ -1,0 +1,3 @@
+frontend/node_modules/
+bot/.venv/
+backend/target/
